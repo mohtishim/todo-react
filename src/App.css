@@ -1,0 +1,12 @@
+@media only screen and (max-width: 900px) {
+  .mainDiv {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center;
+  }
+
+  .input{
+    width: 80% !important;
+  }
+}

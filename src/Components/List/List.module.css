@@ -1,0 +1,10 @@
+@media only screen and (max-width:900px){
+    .list{
+        margin: 20px 0 !important;
+        flex-direction: column;
+    }
+    .btns{
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+}
